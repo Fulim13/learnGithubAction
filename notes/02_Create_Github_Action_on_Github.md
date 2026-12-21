@@ -17,3 +17,5 @@ Notice the Action Tab
 6. After adding `jobs:` to the GHA
 ![img_2.png](img_2.png)
 There is not `steps` or `uses`
+7. After adding `steps:` to the GHA
+![img_3.png](img_3.png)
