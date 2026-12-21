@@ -19,3 +19,9 @@ Notice the Action Tab
 There is not `steps` or `uses`
 7. After adding `steps:` to the GHA
 ![img_3.png](img_3.png)
+8. After adding `runs-on:` to the GHA
+Job 1
+![img_4.png](img_4.png)
+
+Job 2
+![img_5.png](img_5.png)
