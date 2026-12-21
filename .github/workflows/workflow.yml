@@ -21,8 +21,19 @@ jobs:
           username: ${{ secrets.DOCKER_HUB_USERNAME }}
           password: ${{ secrets.DOCKER_HUB_TOKEN }}
 
+      # The runner is an Intel/AMD machine. QEMU lets it pretend to be ARM,
+      # so it can run "go build" inside the ARM (Apple Silicon) image
+      - name: "Set up QEMU"
+        uses: docker/setup-qemu-action@v3
+
+      # Normal docker build makes an image for only one CPU type.
+      # Buildx can build for several CPU types (amd64 + arm64) under one tag
+      - name: "Set up Docker Buildx"
+        uses: docker/setup-buildx-action@v3
+
       - name: "Push to Docker Hub"
         uses: docker/build-push-action@v5
         with:
           push: true
+          platforms: linux/amd64,linux/arm64
           tags: fulim/learngithubaction:latest
