@@ -10,3 +10,4 @@ git branch -M main
 git push -u origin main
 ```
 Notice the Action Tab
+![img.png](img.png)
