@@ -25,3 +25,6 @@ Job 1
 
 Job 2
 ![img_5.png](img_5.png)
+
+9. After using `uses: actions/setup-go@v5`
+![img_6.png](img_6.png)
