@@ -14,3 +14,6 @@ Notice the Action Tab
 
 5. After adding `on: push` to the Github Action
 ![img_1.png](img_1.png)
+6. After adding `jobs:` to the GHA
+![img_2.png](img_2.png)
+There is not `steps` or `uses`
