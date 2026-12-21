@@ -1,0 +1,12 @@
+1. Create a new remote repo
+2. Link remote repo to local repo
+```sh
+git remote add origin https://github.com/Fulim13/learnGithubAction.git
+git branch -M main
+```
+3. Create `.github/workflows/workflow.yml`, and leave it empty
+4. Push to Remote Branch
+```shell
+git push -u origin main
+```
+Notice the Action Tab
