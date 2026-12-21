@@ -11,3 +11,6 @@ git push -u origin main
 ```
 Notice the Action Tab
 ![img.png](img.png)
+
+5. After adding `on: push` to the Github Action
+![img_1.png](img_1.png)
